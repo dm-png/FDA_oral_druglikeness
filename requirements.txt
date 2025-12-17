@@ -1,0 +1,7 @@
+```text
+pandas>=1.3.0
+matplotlib>=3.4.0
+seaborn>=0.11.0
+notebook
+# RDKit is often better installed via Conda, but the pip version works for many:
+rdkit
